@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>全球 HIV 相關國際會議 2026 至 2027</title>
-<meta name="description" content="2026 至 2027 年全球 HIV/AIDS 重要國際會議時序表，含日期、地點、摘要投稿截止日與官方連結。">
+<title>全球 HIV 相關國際會議 2026 至 2028</title>
+<meta name="description" content="2026 至 2028 年全球 HIV/AIDS 重要國際會議時序表，含日期、地點、摘要投稿截止日與官方連結。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -52,6 +52,8 @@ h2.year:first-of-type{margin-top:0}
 .pill.tw{background:var(--tw-bg);color:var(--tw)}
 .pill.tbd{background:var(--tbd-bg);color:var(--tbd)}
 .pill.done{background:#f1efe8;color:#5f5e5a}
+.deadline{margin-right:6px}
+.deadline.closed{color:var(--ink-3);background:#f1efe8;text-decoration:line-through}
 
 footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
 
@@ -72,25 +74,25 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
 
 <header>
   <h1>全球 HIV 相關國際會議</h1>
-  <p class="sub">2026 至 2027 年時序表，含摘要投稿截止日與官方連結</p>
-  <p class="updated">資料更新：2026 年 9 月</p>
+  <p class="sub">2026 至 2027 年時序表，另列 2028 年預告，含摘要投稿截止日與官方連結</p>
+  <p class="updated">資料更新：2026 年 12 月 18 日</p>
 </header>
 
 <section class="stats">
   <div class="stat">
-    <div class="lab">最近一場國內會議</div>
-    <div class="val">10月28日</div>
-    <div class="note">APCS 2026，高雄</div>
+    <div class="lab">下一場會議</div>
+    <div class="val" id="st-next">1月13日</div>
+    <div class="note" id="st-next-n">Bangkok Symposium，曼谷</div>
   </div>
   <div class="stat">
-    <div class="lab">最近的投稿死線</div>
-    <div class="val">10月1日</div>
-    <div class="note">CROI 2027 一般摘要</div>
+    <div class="lab">最近的投稿截止日</div>
+    <div class="val" id="st-due">1月19日</div>
+    <div class="note" id="st-due-n">CROI 2027 Late-breaking</div>
   </div>
   <div class="stat">
     <div class="lab">日期待公布場次</div>
-    <div class="val">4 場</div>
-    <div class="note">含 HIVR4P 亞太場</div>
+    <div class="val" id="st-tbd">3 場</div>
+    <div class="note">含台灣愛滋病學會年會</div>
   </div>
 </section>
 
@@ -101,42 +103,143 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
   <button class="f-btn" data-f="tw">台灣相關</button>
 </nav>
 
-<h2 class="year">2026 年</h2>
+<h2 class="year">2027 年</h2>
 
-<article class="ev past" data-s="past">
-  <div class="date past">2月22至25日</div>
+<article class="ev" data-start="2027-01-13" data-end="2027-01-15">
+  <div class="date">1月13至15日</div>
   <div>
-    <div class="name">CROI 2026<span class="pill done">已結束</span></div>
-    <div class="meta">丹佛，美國</div>
+    <div class="name">第29屆 Bangkok International Symposium on HIV Medicine</div>
+    <div class="meta">Eastin Grand Hotel Phayathai，曼谷，泰國　HIV-NAT 主辦</div>
+    <div class="link-row"><a href="https://www.hivnat.org/bangkoksymposium/" target="_blank" rel="noopener">hivnat.org/bangkoksymposium</a></div>
   </div>
 </article>
 
-<article class="ev past" data-s="past">
-  <div class="date past">6月18至20日</div>
+<article class="ev" data-tags="tw tbd">
+  <div class="date tbd">日期待確認</div>
   <div>
-    <div class="name">第11屆 APACC<span class="pill done">已結束</span></div>
-    <div class="meta">千葉／東京，日本</div>
+    <div class="name">台灣愛滋病學會年會<span class="pill tw">國內</span><span class="pill tbd">日期待確認</span></div>
+    <div class="meta">高雄，台灣　第十屆第三次會員大會暨學術研討會，論文發表自 2026 年 10 月 16 日開放投稿，日期與截止日請見學會公告</div>
+    <div class="link-row"><a href="https://www.aids-care.org.tw/" target="_blank" rel="noopener">aids-care.org.tw</a></div>
   </div>
 </article>
 
-<article class="ev past" data-s="past">
-  <div class="date past">7月26至31日</div>
+<article class="ev" data-start="2027-03-21" data-end="2027-03-24">
+  <div class="date">3月21至24日</div>
   <div>
-    <div class="name">AIDS 2026　第26屆世界愛滋病大會<span class="pill done">已結束</span></div>
-    <div class="meta">里約熱內盧，巴西　主題 Rethink. Rebuild. Rise.</div>
+    <div class="name">CROI 2027　第34屆</div>
+    <div class="meta">聖地牙哥，美國　一般摘要已於 2026 年 10 月 1 日截止</div>
+    <div class="deadline" data-due="2027-01-19">Late-breaking 摘要截止：1 月 19 日 17:00 PT（台灣時間 1 月 20 日 09:00）</div>
+    <div class="deadline" data-due="2027-01-19">報名費調漲：1 月 20 日起</div>
+    <div class="link-row"><a href="https://www.croiconference.org/about/croi-2027-preliminary-important-dates-and-deadlines/" target="_blank" rel="noopener">croiconference.org 重要日程</a></div>
   </div>
 </article>
 
-<article class="ev" data-s="up tw">
-  <div class="date">10月28至29日</div>
+<article class="ev" data-start="2027-06-17" data-end="2027-06-19">
+  <div class="date">6月17至19日</div>
   <div>
-    <div class="name">APCS 2026　第8屆亞太藥愛研討會<span class="pill tw">國內</span></div>
-    <div class="meta">高雄展覽館，台灣　首度移師台北以外城市，與台灣同志遊行同期</div>
+    <div class="name">第12屆 APACC</div>
+    <div class="meta">曼谷，泰國</div>
+    <div class="deadline" data-due="2027-02-19">摘要截止：2 月 19 日</div>
+    <div class="link-row"><a href="https://academicmedicaleducation.com/programs/12th-apacc-2027" target="_blank" rel="noopener">academicmedicaleducation.com</a></div>
+  </div>
+</article>
+
+<article class="ev" data-start="2027-07-10" data-end="2027-07-12">
+  <div class="date">7月10至12日</div>
+  <div>
+    <div class="name">HIVR4P 2027　第6屆 HIV 預防研究大會</div>
+    <div class="meta">日內瓦，瑞士　緊接 IAS 2027 之前舉行，兩會合稱 HIV Science Geneva 2027，同一篇摘要不可同時投兩會</div>
+    <div class="deadline" data-due="2027-01-20">摘要截止：1 月 20 日 23:59 CET（台灣時間 1 月 21 日 06:59）</div>
+    <div class="deadline" data-due="2027-04-21">Late-breaker：3 月 25 日至 4 月 21 日</div>
+    <div class="link-row"><a href="https://www.iasociety.org/conferences/hivscience2027" target="_blank" rel="noopener">iasociety.org/conferences/hivscience2027</a></div>
+  </div>
+</article>
+
+<article class="ev" data-start="2027-07-12" data-end="2027-07-15">
+  <div class="date">7月12至15日</div>
+  <div>
+    <div class="name">IAS 2027　第14屆 HIV Science 大會</div>
+    <div class="meta">日內瓦，瑞士　實體與線上並行，預計約 5000 人參加</div>
+    <div class="deadline" data-due="2027-01-20">摘要與獎助金截止：1 月 20 日 23:59 CET（台灣時間 1 月 21 日 06:59）</div>
+    <div class="deadline" data-due="2027-02-09">早鳥報名截止：2 月 9 日</div>
+    <div class="deadline" data-due="2027-04-21">Late-breaker：3 月 25 日至 4 月 21 日</div>
+    <div class="link-row"><a href="https://www.iasociety.org/conferences/hivscience2027/about/key-dates" target="_blank" rel="noopener">iasociety.org 重要日程</a></div>
+  </div>
+</article>
+
+<article class="ev" data-start="2027-10-06" data-end="2027-10-09">
+  <div class="date">10月6至9日</div>
+  <div>
+    <div class="name">EACS 2027　第21屆歐洲愛滋病大會</div>
+    <div class="meta">布拉格，捷克　投稿時程尚未公布</div>
+    <div class="link-row"><a href="https://www.eacsociety.org/european-aids-conference/eacs-2027-prague/" target="_blank" rel="noopener">eacsociety.org</a></div>
+  </div>
+</article>
+
+<article class="ev" data-tags="tbd">
+  <div class="date tbd">待公布</div>
+  <div>
+    <div class="name">APCS 2027　第9屆亞太藥愛研討會<span class="pill tbd">待公布</span></div>
+    <div class="meta">日期與主辦城市尚未公布</div>
     <div class="link-row"><a href="https://www.apcsymposium.org" target="_blank" rel="noopener">apcsymposium.org</a></div>
   </div>
 </article>
 
-<article class="ev" data-s="up">
+<h2 class="year">2028 年</h2>
+
+<article class="ev" data-tags="tbd">
+  <div class="date tbd">7月（待定）</div>
+  <div>
+    <div class="name">AIDS 2028　第27屆世界愛滋病大會<span class="pill tbd">城市待公布</span></div>
+    <div class="meta">由亞太及太平洋島國區主辦，主辦城市尚未公布</div>
+    <div class="link-row"><a href="https://www.iasociety.org/hosting-aids-2028" target="_blank" rel="noopener">iasociety.org</a></div>
+  </div>
+</article>
+
+<h2 class="year">2026 年</h2>
+
+<article class="ev" data-start="2026-01-31" data-end="2026-01-31" data-tags="tw">
+  <div class="date">1月31日</div>
+  <div>
+    <div class="name">台灣愛滋病學會年會<span class="pill tw">國內</span></div>
+    <div class="meta">張榮發基金會國際會議中心，台北　第十屆第二次會員大會暨學術研討會</div>
+  </div>
+</article>
+
+<article class="ev" data-start="2026-02-22" data-end="2026-02-25">
+  <div class="date">2月22至25日</div>
+  <div>
+    <div class="name">CROI 2026　第33屆</div>
+    <div class="meta">丹佛，美國</div>
+  </div>
+</article>
+
+<article class="ev" data-start="2026-06-18" data-end="2026-06-20">
+  <div class="date">6月18至20日</div>
+  <div>
+    <div class="name">第11屆 APACC</div>
+    <div class="meta">東京，日本</div>
+  </div>
+</article>
+
+<article class="ev" data-start="2026-07-26" data-end="2026-07-31">
+  <div class="date">7月26至31日</div>
+  <div>
+    <div class="name">AIDS 2026　第26屆世界愛滋病大會</div>
+    <div class="meta">里約熱內盧，巴西　主題 Rethink. Rebuild. Rise.</div>
+  </div>
+</article>
+
+<article class="ev" data-start="2026-10-28" data-end="2026-10-29" data-tags="tw">
+  <div class="date">10月28至29日</div>
+  <div>
+    <div class="name">APCS 2026　第8屆亞太藥愛研討會<span class="pill tw">國內</span></div>
+    <div class="meta">高雄，台灣　首度移師台北以外城市</div>
+    <div class="link-row"><a href="https://www.apcsymposium.org" target="_blank" rel="noopener">apcsymposium.org</a></div>
+  </div>
+</article>
+
+<article class="ev" data-start="2026-11-02" data-end="2026-11-03">
   <div class="date">11月2至3日</div>
   <div>
     <div class="name">HepHIV 2026</div>
@@ -144,7 +247,7 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
   </div>
 </article>
 
-<article class="ev" data-s="up">
+<article class="ev" data-start="2026-11-08" data-end="2026-11-11">
   <div class="date">11月8至11日</div>
   <div>
     <div class="name">HIV Glasgow 2026</div>
@@ -153,96 +256,74 @@ footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-si
   </div>
 </article>
 
-<h2 class="year">2027 年</h2>
-
-<article class="ev" data-s="tbd tw">
-  <div class="date tbd">2月（待定）</div>
-  <div>
-    <div class="name">台灣愛滋病學會年會<span class="pill tw">國內</span><span class="pill tbd">日期待公布</span></div>
-    <div class="meta">台北，台灣</div>
-  </div>
-</article>
-
-<article class="ev" data-s="up">
-  <div class="date">3月21至24日</div>
-  <div>
-    <div class="name">CROI 2027　第34屆</div>
-    <div class="meta">聖地牙哥，美國</div>
-    <div class="deadline">一般摘要截止：2026 年 10 月 1 日</div>
-    <div class="link-row"><a href="https://www.croiconference.org/" target="_blank" rel="noopener">croiconference.org</a></div>
-  </div>
-</article>
-
-<article class="ev" data-s="up">
-  <div class="date">6月（日期待定）</div>
-  <div>
-    <div class="name">第12屆 APACC</div>
-    <div class="meta">曼谷，泰國</div>
-  </div>
-</article>
-
-<article class="ev" data-s="up">
-  <div class="date">7月12至15日</div>
-  <div>
-    <div class="name">IAS 2027　第14屆 HIV Science 大會</div>
-    <div class="meta">日內瓦 Palexpo，瑞士　預計約 5000 人參加</div>
-    <div class="deadline">註冊自 2026 年 11 月開放</div>
-    <div class="link-row"><a href="https://www.iasociety.org/conferences/ias2027" target="_blank" rel="noopener">iasociety.org</a></div>
-  </div>
-</article>
-
-<article class="ev" data-s="up">
-  <div class="date">10月6至9日</div>
-  <div>
-    <div class="name">EACS 2027　第21屆歐洲愛滋病大會</div>
-    <div class="meta">布拉格，捷克</div>
-    <div class="link-row"><a href="https://eacs-conference.com/eacs-2027/" target="_blank" rel="noopener">eacs-conference.com</a></div>
-  </div>
-</article>
-
-<article class="ev" data-s="tbd">
-  <div class="date tbd">10月（待定）</div>
-  <div>
-    <div class="name">APCS 2027　第9屆亞太藥愛研討會<span class="pill tbd">地點待公布</span></div>
-    <div class="meta">主辦城市尚未公布</div>
-  </div>
-</article>
-
-<article class="ev" data-s="tbd">
-  <div class="date tbd">日期待定</div>
-  <div>
-    <div class="name">HIVR4P　第6屆 HIV 預防研究大會<span class="pill tbd">待公布</span></div>
-    <div class="meta">由亞太及太平洋島國區主辦，主辦城市與日期尚未公布</div>
-    <div class="link-row"><a href="https://www.iasociety.org/" target="_blank" rel="noopener">iasociety.org</a></div>
-  </div>
-</article>
-
 <footer>
-  日期以各大會官方網站公告為準，投稿截止日與註冊時程可能調整，建議行前再次確認。
+  日期以各大會官方網站公告為準，投稿截止日與註冊時程可能調整，建議行前再次確認。已結束的場次與已過的截止日會依瀏覽當天日期自動標示。
 </footer>
 
 </div>
 
 <script>
-document.querySelectorAll('.f-btn').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    document.querySelectorAll('.f-btn').forEach(function (b) { b.classList.remove('on'); });
-    btn.classList.add('on');
-    var f = btn.dataset.f;
-    document.querySelectorAll('.ev').forEach(function (ev) {
-      var s = ev.dataset.s || '';
-      ev.classList.toggle('hide', f !== 'all' && s.indexOf(f) === -1);
-    });
-    document.querySelectorAll('.year').forEach(function (h) {
-      var next = h.nextElementSibling, visible = false;
-      while (next && next.classList.contains('ev')) {
-        if (!next.classList.contains('hide')) visible = true;
-        next = next.nextElementSibling;
-      }
-      h.style.display = visible ? '' : 'none';
+(function () {
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  function d(s) { var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function md(x) { return (x.getMonth() + 1) + '月' + x.getDate() + '日'; }
+  var nextEv = null, nextDue = null, tbd = 0;
+
+  document.querySelectorAll('.ev').forEach(function (ev) {
+    var tags = (ev.dataset.tags || '').split(' ').filter(Boolean);
+    var name = ev.querySelector('.name');
+    if (ev.dataset.end && d(ev.dataset.end) < today) {
+      tags.push('past');
+      ev.classList.add('past');
+      ev.querySelector('.date').classList.add('past');
+      var pill = document.createElement('span');
+      pill.className = 'pill done';
+      pill.textContent = '已結束';
+      name.appendChild(pill);
+    } else if (ev.dataset.start) {
+      tags.push('up');
+      var st = d(ev.dataset.start);
+      if (!nextEv || st < nextEv.t) nextEv = { t: st, n: name.firstChild.textContent.trim() };
+    }
+    if (tags.indexOf('tbd') !== -1) tbd++;
+    ev.dataset.s = tags.join(' ');
+
+    ev.querySelectorAll('.deadline').forEach(function (dl) {
+      var due = d(dl.dataset.due);
+      if (due < today) { dl.classList.add('closed'); return; }
+      if (tags.indexOf('past') !== -1) return;
+      if (!nextDue || due < nextDue.t) nextDue = { t: due, n: name.firstChild.textContent.trim().split('　')[0] };
     });
   });
-});
+
+  function set(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
+  if (nextEv) { set('st-next', md(nextEv.t)); set('st-next-n', nextEv.n); }
+  else { set('st-next', '待公布'); set('st-next-n', ''); }
+  if (nextDue) { set('st-due', md(nextDue.t)); set('st-due-n', nextDue.n); }
+  else { set('st-due', '無'); set('st-due-n', '目前沒有已公布的截止日'); }
+  set('st-tbd', tbd + ' 場');
+
+  document.querySelectorAll('.f-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.f-btn').forEach(function (b) { b.classList.remove('on'); });
+      btn.classList.add('on');
+      var f = btn.dataset.f;
+      document.querySelectorAll('.ev').forEach(function (ev) {
+        var s = (ev.dataset.s || '').split(' ');
+        ev.classList.toggle('hide', f !== 'all' && s.indexOf(f) === -1);
+      });
+      document.querySelectorAll('.year').forEach(function (h) {
+        var next = h.nextElementSibling, visible = false;
+        while (next && next.classList.contains('ev')) {
+          if (!next.classList.contains('hide')) visible = true;
+          next = next.nextElementSibling;
+        }
+        h.style.display = visible ? '' : 'none';
+      });
+    });
+  });
+})();
 </script>
 </body>
 </html>
